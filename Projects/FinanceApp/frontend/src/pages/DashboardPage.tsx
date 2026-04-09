@@ -26,7 +26,7 @@ export function DashboardPage() {
   };
 
   return (
-    <div className="p-6 max-w-6xl mx-auto">
+    <div className="p-4 sm:p-6 max-w-6xl mx-auto">
       <div className="flex items-center justify-between mb-6">
         <div>
           <h1 className="text-2xl font-bold text-slate-800">Dashboard</h1>
@@ -44,7 +44,7 @@ export function DashboardPage() {
         </div>
         <button
           onClick={() => setShowAdd(true)}
-          className="bg-blue-600 text-white px-4 py-2 rounded-xl text-sm font-medium hover:bg-blue-700 cursor-pointer"
+          className="bg-blue-600 text-white px-4 py-2.5 rounded-xl text-sm font-medium hover:bg-blue-700 cursor-pointer min-h-[44px] flex items-center"
         >
           + New Account
         </button>

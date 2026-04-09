@@ -47,23 +47,23 @@ export function TransactionList({ accountId }: Props) {
         <h3 className="font-semibold text-slate-700">Transactions</h3>
         <button
           onClick={() => setShowAdd(true)}
-          className="text-sm bg-blue-600 text-white px-3 py-1.5 rounded-lg hover:bg-blue-700 cursor-pointer"
+          className="text-sm bg-blue-600 text-white px-3 py-2.5 rounded-lg hover:bg-blue-700 cursor-pointer min-h-[44px] flex items-center"
         >
           + Add Transaction
         </button>
       </div>
 
-      <div className="flex gap-3 mb-3">
+      <div className="flex flex-col sm:flex-row gap-2 mb-3">
         <input
           value={search}
           onChange={(e) => { setSearch(e.target.value); setPage(1); }}
           placeholder="Search payee…"
-          className="flex-1 border border-slate-300 rounded-lg px-3 py-1.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
+          className="flex-1 border border-slate-300 rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 min-h-[44px]"
         />
         <select
           value={typeFilter}
           onChange={(e) => { setTypeFilter(e.target.value as TransactionType | ''); setPage(1); }}
-          className="border border-slate-300 rounded-lg px-3 py-1.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
+          className="border border-slate-300 rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 min-h-[44px]"
         >
           <option value="">All Types</option>
           <option>Income</option>
